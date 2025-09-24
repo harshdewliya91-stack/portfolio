@@ -1,0 +1,171 @@
+@import 'utilities.css';
+    
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    -weblit-font-smoothing: antialiased;
+}
+html{
+    scroll-behavior: smooth;
+}
+header{
+    background-color: black;
+    height: 655px;
+    clip-path: polygon(0 0, 100% 0,100% 100%, 70% 90%, 0 100%);
+}
+.container{
+    max-width:  1200px;
+    padding: 0 25px;
+    margin: 0 200px;
+}
+header nav .left a{
+    color:aliceblue;
+    text-decoration: none;
+    margin-right: 2rem;
+    text-transform: uppercase;
+    transition: all .3s ease;
+}
+header nav .left a:hover{
+    color: rgb(128, 128, 208);
+}
+header nav .left img{
+    color: white ;
+}
+header nav{
+    padding: 2rem 0;
+}
+header nav.branding{
+    margin-right: 2rem;
+
+}
+.hero .left img{
+    width:300px;
+
+}
+.hero .right h1{
+    color:aliceblue;
+}
+.hero .right h3{
+    color:aliceblue;
+
+}
+.hero .right p{
+    color:aliceblue;
+}
+.hero .right h3{
+    color:rgb(7, 228, 228);
+}
+.hero .right h1{
+    margin-bottom: 1rem;
+}
+.hero .right span{
+     color:rgb(7, 228, 228);
+}
+.hero .right p{
+    line-height: 1.9;
+    margin-bottom: 2rem;
+}
+.about img{
+    max-height: 600px;
+    width: 400px ;
+    margin:2rem;
+  
+}
+.about .right{
+    font-size: 1.2rem;
+    font-weight: 400;
+    margin-bottom:1rem;
+}
+.about h1 span{
+    color:aqua;
+}
+.about h1{
+    margin-bottom: 1rem;
+
+}
+.about h4{
+    margin-bottom: 1rem;
+
+}
+
+.section-heading{
+    color:#211616;
+    text-align: center;
+    margin-bottom: 1rem;
+    line-height: 0.5;
+}
+.card-wrapper img{
+    max-height: 50px;
+    
+}
+.section-heading span{
+    color:aqua;
+ 
+}
+.section-heading+p{
+    color:rgb(0, 1, 1);
+    font-family:'Lato',sans-serif;
+    margin-bottom: 3rem;
+    text-align: center;
+ 
+}
+section.services .card-wrapper{
+    display:grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-row-gap:2rem;
+    grid-column-gap:2rem;
+}
+section.services{
+    padding-bottom: 3rem;
+    background:rgb(219, 213, 213);
+}
+section.services .card-wrapper .card{
+    background:white;
+    padding:3rem 2rem;
+    position:relative;
+    text-align: center;
+    transition: all .3s ease;
+}
+section.services .card-wrapper .card img{
+    position:absolute;
+    top:-1.5rem;
+    left:35%;
+}
+section.services .card-wrapper .card:hover{
+    background:black;
+}
+section.services .card-wrapper .card:hover h2,section.services .card-wrapper .card:hover p{
+    color:white;
+}
+section.freelancer{
+    height: 350px; ;
+    text-align: center;
+    background:linear-gradient(rgba(0,0,0,0.8),rgba(0,0,0,0.8)),url(../Harsh/camera.png);
+    color:white;
+    clip-path: polygon(0 0, 100% 0,100% 100%, 60% 80%, 0 100%);
+    padding-bottom: 14rem;
+    padding-top: 3rem;
+}
+section.freelancer h1{
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+}
+section.freelancer p{
+    margin-bottom: 2rem;
+    font-family: 'Lato',sans-serif;
+}
+section.work{
+    margin-top: 3rem;
+    background: rgb(234, 234, 234);
+    height:550px;
+    
+}
+section.work img{
+    max-height: 180px;
+    
+}
+section.work.card{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+}
